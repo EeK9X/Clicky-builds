@@ -1,6 +1,6 @@
 {
-  "version": "2.8.0",
-  "notes": "Text size is now a slider with 5 stops (70% to 150%), 100% in the middle. Updates now come from this public builds repo, so Check for updates works without any setup.",
-  "zip": "Clicky-2.8.0-portable.zip",
-  "sha256": "15267db2dfe0850e65b79cf3b79a92ddd51ca9a46ed6c8850b6b328fc6aa13d0"
+  "version": "2.8.1",
+  "notes": "Semibold labels and headings now use Windows 11's real Semibold font (they showed as Bold), and dialogs use the same font as the window.",
+  "zip": "Clicky-2.8.1-portable.zip",
+  "sha256": "296002339518ea024ffa5f3359b94f0c551a4af8e88033362eef2477167860c8"
 }
