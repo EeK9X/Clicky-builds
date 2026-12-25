@@ -1,6 +1,6 @@
 {
-  "version": "2.8.1",
-  "notes": "Semibold labels and headings now use Windows 11's real Semibold font (they showed as Bold), and dialogs use the same font as the window.",
-  "zip": "Clicky-2.8.1-portable.zip",
-  "sha256": "296002339518ea024ffa5f3359b94f0c551a4af8e88033362eef2477167860c8"
+  "version": "2.8.2",
+  "notes": "The mouse stays smooth while Clicky's window is open. Older saved settings are kept when you start fresh, and uninstalling leaves other programs' files alone. Updates are checked for damage and work in any folder.",
+  "zip": "Clicky-2.8.2-portable.zip",
+  "sha256": "2f85ad3b18165688409d4398ff936d9437731b45729a4610384ab206fadd1899"
 }
