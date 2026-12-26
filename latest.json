@@ -1,6 +1,6 @@
 {
-  "version": "2.8.2-rust.2",
-  "notes": "Fixes the first preview, which didn't start on Windows. It does what Clicky 2.8.2 does.",
-  "zip": "Clicky-Rust-2.8.2-rust.2-portable.zip",
-  "sha256": "44afe5c1ec5108cf23f4016495c47f1c7a6f63b305cb2e52e8d0628da9e234ed"
+  "version": "2.8.3-rust.1",
+  "notes": "Matches Clicky 2.8.3: files other programs keep in the Data folder stay. The copy of your settings stays safe while its drive isn't connected, and long lists and sliders work better with the keyboard.",
+  "zip": "Clicky-Rust-2.8.3-rust.1-portable.zip",
+  "sha256": "37d1158473728cd97bcc7c90eb3ac415ebb8389d420e8dacde13934d779d3eaa"
 }
