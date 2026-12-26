@@ -1,6 +1,6 @@
 {
-  "version": "2.8.2",
-  "notes": "The mouse stays smooth while Clicky's window is open. Older saved settings are kept when you start fresh, and uninstalling leaves other programs' files alone. Updates are checked for damage and work in any folder.",
-  "zip": "Clicky-2.8.2-portable.zip",
-  "sha256": "2f85ad3b18165688409d4398ff936d9437731b45729a4610384ab206fadd1899"
+  "version": "2.8.3",
+  "notes": "If another program shares Clicky's Data folder, Clicky now leaves all of that program's files alone.",
+  "zip": "Clicky-2.8.3-portable.zip",
+  "sha256": "67b52aea759f3289d0c8cfc5a31f1f5389fff7d6a2765fd2644c6ad4abab8af4"
 }
