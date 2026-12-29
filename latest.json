@@ -1,6 +1,6 @@
 {
-  "version": "2.9.0",
-  "notes": "Shorter texts, a Guide link, and a Credits line with the license texts.",
-  "zip": "Clicky-2.9.0-portable.zip",
-  "sha256": "7b0d331d8e81b47709e7b7517093df5fcaaa93295df3127cd0b6cfe2611f63e1"
+  "version": "2.9.1",
+  "notes": "New icon. Fixes for recording keys and for uninstalling one of two copies.",
+  "zip": "Clicky-2.9.1-portable.zip",
+  "sha256": "4016dba1afa820dca8550010d3daab8a02af0f956cac7e08e090a2547de1246d"
 }
