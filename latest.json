@@ -1,6 +1,6 @@
 {
-  "version": "2.8.3",
-  "notes": "If another program shares Clicky's Data folder, Clicky now leaves all of that program's files alone.",
-  "zip": "Clicky-2.8.3-portable.zip",
-  "sha256": "67b52aea759f3289d0c8cfc5a31f1f5389fff7d6a2765fd2644c6ad4abab8af4"
+  "version": "2.9.0",
+  "notes": "Shorter texts, a Guide link, and a Credits line with the license texts.",
+  "zip": "Clicky-2.9.0-portable.zip",
+  "sha256": "7b0d331d8e81b47709e7b7517093df5fcaaa93295df3127cd0b6cfe2611f63e1"
 }
