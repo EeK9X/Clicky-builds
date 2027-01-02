@@ -35,7 +35,7 @@ At most once a day, a few seconds after it starts, Clicky asks GitHub for the ne
 
 ## Theme and text size
 
-In the window: Theme is Dark (default), Light, or Match Windows (follows Settings > Personalization > Colors > app mode). Text size is 70% to 150% (a slider with 5 stops); the window resizes to fit. Drag the dots in the bottom-right corner to make the window bigger or smaller: everything scales with its width. The window always opens at its normal size again. If it is taller than the screen, scroll with the mouse wheel or Page Up / Page Down. Hover over a control for a short tip.
+In the window: Theme is Dark (default), Light, or Match Windows (follows Settings > Personalization > Colors > app mode). Text size is 70% to 150% (a slider with 5 stops); the window resizes to fit. Drag the dots in the bottom-right corner to make the window bigger or smaller: everything scales with its width. The window always opens at its normal size again. If it is taller than the screen, scroll with the mouse wheel or Page Up / Page Down. Hover or Tab to a control for a tip.
 
 ## About
 

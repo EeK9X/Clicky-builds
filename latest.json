@@ -1,6 +1,6 @@
 {
-  "version": "2.10.0",
-  "notes": "Settings now line up with names. Daily startup check; blue button means update.",
-  "zip": "Clicky-2.10.0-portable.zip",
-  "sha256": "d2f22243bd28aa822e9fc1dd64e0d9de0885de97a2691ac2397da833e7536542"
+  "version": "2.10.1",
+  "notes": "Tooltips now also show when you Tab or arrow to a control.",
+  "zip": "Clicky-2.10.1-portable.zip",
+  "sha256": "189d0f760d1a3e4e774180570f84e5f1ec54c991e6e496f0674665d0c6fbaafa"
 }
