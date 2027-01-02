@@ -29,7 +29,9 @@ Unzip Clicky into a new folder next to your Squeaky folder and start it: it offe
 
 ## Updating
 
-Options area > Updates > "Check for updates". If a newer version exists, press "Update now": Clicky downloads it, restarts and keeps your settings (a copy is saved as Data\settings.pre-update.ini). A damaged download is never installed. Nothing is checked in the background; it only looks when you click. No internet? Use "Install from .zip file..." and pick a Clicky zip.
+"Check for updates" is in the window, next to "Online update". If a newer version exists, press "Update now": Clicky downloads it, restarts and keeps your settings (a copy is saved as Data\settings.pre-update.ini). A damaged download is never installed. No internet? Use "Install from .zip file", next to "Offline update", and pick a Clicky zip.
+
+At most once a day, a few seconds after it starts, Clicky asks GitHub for the newest version number (GitHub sees your IP address, as with any website). If there is one, the button turns blue and reads "Update to" with its number. Nothing else shows and nothing is downloaded. To turn this off, use "Check at startup", above the button.
 
 ## Theme and text size
 
@@ -57,7 +59,7 @@ A macro shows in the window as "Macro: ...". Choosing a new action for that butt
 ## Good to know
 
 - A key or combo stays held for as long as you hold the mouse button, so "hold to talk" style keys in games work. Macros play once per click.
-- Remapped buttons no longer do their original Back/Forward action. Click "Remapping on" in the window (or tray icon > Pause remapping) to get the normal buttons back for a while, or set a button to Default.
+- Remapped buttons no longer do their original Back/Forward action. Click "Pause" in the window (or tray icon > Pause remapping) to get the normal buttons back for a while, or set a button to Default.
 - The precision button changes speed inside the trackball itself, so Windows never sees it and it can't be remapped. Left and right click are left alone on purpose (they only light up in the picture).
 - Keys can't be sent into programs running as administrator unless this app is also run as administrator. Normal games and apps are fine.
 - It uses almost no CPU or memory and only looks at mouse button presses.
@@ -88,14 +90,14 @@ Deleting the folder removes the app, except for those two things. A leftover sta
 
 The first time you start the app in a folder, it asks two things.
 
-1. Restore saved settings? It lists any copy it finds from an earlier install (in %APPDATA%\Clicky Settings or Documents), and lets you pick another folder ("Restore from a folder..."). Or "Start fresh". Closing the question also starts fresh and leaves saved copies alone.
+1. Restore saved settings? It lists any copy it finds from an earlier install (in %APPDATA%\Clicky Settings or Documents), and lets you pick another folder ("Restore from a folder"). Or "Start fresh". Closing the question also starts fresh and leaves saved copies alone.
 2. Keep a copy of your settings outside this folder? The choices are the Windows user folder (%APPDATA%\Clicky Settings, recommended), a folder you pick, or no copy (the default). A copy is updated every time your settings change, so it survives deleting this folder and can be restored by a new copy of the app. Different settings already saved there are renamed to "settings (previous).ini". If the copy can't be written, for example on an unplugged drive, Clicky tells you.
 
 To stop the copy later, delete Data\backup.txt.
 
 ## Uninstall
 
-Window > Uninstall..., tray icon > Uninstall..., or run Clicky.exe --uninstall (this also closes a running copy). Choose:
+Window > Uninstall, tray icon > Uninstall, or run Clicky.exe --uninstall (this also closes a running copy). Choose:
 
 - "Uninstall and keep my settings": saves settings.ini to a folder. If you chose a settings copy, that is the folder. Otherwise you pick one (Documents is pre-selected) and a "Clicky Settings" folder is made inside it.
 - "Uninstall and delete everything": also removes the settings copy.

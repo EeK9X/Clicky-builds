@@ -1,6 +1,6 @@
 {
-  "version": "2.9.2",
-  "notes": "Three small fixes for the license files next to Clicky.",
-  "zip": "Clicky-2.9.2-portable.zip",
-  "sha256": "8abcaf8c42c915eeb43e8aaf395abeca611ef890c83245e101042ce18650a5ba"
+  "version": "2.10.0",
+  "notes": "Settings now line up with names. Daily startup check; blue button means update.",
+  "zip": "Clicky-2.10.0-portable.zip",
+  "sha256": "d2f22243bd28aa822e9fc1dd64e0d9de0885de97a2691ac2397da833e7536542"
 }
